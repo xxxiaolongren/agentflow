@@ -56,8 +56,10 @@ agentflow/
 
 ## 安装
 
-```
-npx skills add <github-user>/agentflow
+```bash
+# 进入你的项目，克隆到 skills 目录
+mkdir -p .claude/skills
+git clone https://github.com/xxxiaolongren/agentflow .claude/skills/agentflow
 ```
 
-或手动复制到 `.claude/skills/agentflow/`
+安装后重启 Claude Code，说"用 AgentFlow 处理任务"即可自动加载。

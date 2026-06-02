@@ -6,22 +6,47 @@
 
 ---
 
-## 怎么用
+## 5 分钟上手
 
-1. 安装 Claude Code（[官网](https://claude.ai/code)）
-2. 安装 AgentFlow：
-
+### 1. 装 Claude Code
 ```bash
-# 克隆到项目的 skills 目录
+npm install -g @anthropic-ai/claude-code
+```
+
+### 2. 装 AgentFlow
+```bash
 mkdir -p .claude/skills
 git clone https://github.com/xxxiaolongren/agentflow .claude/skills/agentflow
 ```
 
-3. 对 Claude Code 说：**"用 AgentFlow 帮我处理这个任务"**
+### 3. 开始用
+对 Claude Code 说：**"帮我处理这个任务，用 AgentFlow"**
+
+老板 Agent 会自动评估风险、选流程、调度团队、审查代码——你只需要在关键时刻做决策。
 
 ---
 
-## 它做了什么
+## 实际效果
+
+拿一个真实任务举例（T014，28/40 分，C 档）：
+
+```
+用户：帮我把避坑手册升级成自动化检查系统
+
+老板 Agent：
+→ 自动四维评分：28/40 → 档位 C → 全流程 7 角色
+→ 派侦察员分析代码（发现 12 个依赖 + 6 个覆盖缺口）
+→ 派员工写代码（6 个新文件 + 1 个修改）
+→ 监理-A 和监理-B 并行审查
+→ 监理-A 发现 10 个问题（代码质量/安全）
+→ 监理-B 发现 6 个问题（逻辑/需求）
+→ 老板交叉检验：仅 1 项双方都发现，其余 14 项互补
+→ 员工修复全部 15 个问题
+→ 测试员验证通过
+→ 归档员提炼 4 条经验写入知识库
+```
+
+完整过程记录在 [T014 工作日志](https://github.com/xxxiaolongren/agentflow/blob/main/docs/T014-example.md)。
 
 ### 四维评分 → 自动选流程
 
@@ -61,4 +86,4 @@ MIT 协议。随便用、随便改、随便分发。
 
 ## 不会用 GitHub？
 
-关注小红书 **[你的账号]**，我会发视频一步一步教你。或者直接私信我，帮你装好。
+关注小红书 **@xxxiaolongren**，搜索"AI 七人团队"看视频教程。不会装的话直接私信，免费帮你搞定。
